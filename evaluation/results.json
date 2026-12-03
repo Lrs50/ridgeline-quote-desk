@@ -1,0 +1,47 @@
+{
+  "threshold": 0.8,
+  "extraction_accuracy": 1.0,
+  "match_precision": 1.0,
+  "match_recall": 0.941,
+  "additional_metrics": {
+    "n_rfqs": 3,
+    "n_lines": 19,
+    "customer_accuracy": 1.0,
+    "line_count_accuracy": 1.0,
+    "part_accuracy": 1.0,
+    "match_method_accuracy": 0.947,
+    "key_flag_accuracy": 1.0,
+    "review_policy": "needs_review = confidence < threshold OR any blocking flag (see REVIEW_REASONS in ridgeline/matching.py). Motto: sending a client an uncertain quote hurts more than asking a human to verify it.",
+    "review_rate": 0.263,
+    "review_reasons": {
+      "customer gave no unit": 1,
+      "customer refers to something not in the request": 1,
+      "part chosen by LLM": 1,
+      "item resolved from another line": 1,
+      "cross-reference row carries a warning note": 1,
+      "no matching product": 1
+    },
+    "outcomes_at_threshold": {
+      "ok": 16,
+      "FP": 0,
+      "review": 1,
+      "missed": 0,
+      "null": 2,
+      "--": 0
+    },
+    "precision_recall_at": {
+      "0.5": {
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      "0.8": {
+        "precision": 1.0,
+        "recall": 0.941
+      },
+      "0.9": {
+        "precision": 1.0,
+        "recall": 0.824
+      }
+    }
+  }
+}

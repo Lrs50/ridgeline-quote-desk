@@ -25,3 +25,7 @@ Thumbs.db
 Desktop.ini
 .idea/
 .vscode/
+
+# Pipeline intermediate artifacts
+artifacts/
+bash.exe.stackdump
